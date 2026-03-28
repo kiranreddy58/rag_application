@@ -1,0 +1,62 @@
+[
+    {
+        "question": "How many players are in a standard cricket team?",
+        "expected_answer": "Eleven players."
+    },
+    {
+        "question": "What are the three main formats of international cricket?",
+        "expected_answer": "Test matches, One Day Internationals (ODIs), and Twenty20 Internationals (T20Is)."
+    },
+    {
+        "question": "Which two teams played the first official Test match in 1877?",
+        "expected_answer": "Australia and England."
+    },
+    {
+        "question": "What is a cover drive?",
+        "expected_answer": "An attacking batting shot played through the off-side field targeting the covers."
+    },
+    {
+        "question": "Which batting shot is typically played against slow spin bowling while kneeling?",
+        "expected_answer": "The sweep shot."
+    },
+    {
+        "question": "What are two innovative batting shots introduced in modern T20 cricket?",
+        "expected_answer": "The switch-hit and the scoop."
+    },
+    {
+        "question": "What does swing bowling involve?",
+        "expected_answer": "Getting the ball to curve through the air, either towards or away from the batter."
+    },
+    {
+        "question": "Which direction does leg spin turn for a right-handed batter?",
+        "expected_answer": "It turns from the leg side to the off side."
+    },
+    {
+        "question": "What is a yorker?",
+        "expected_answer": "A delivery pitched right at the batter's feet."
+    },
+    {
+        "question": "Where are slip fielders positioned?",
+        "expected_answer": "Behind the batter on the off side to catch edged balls."
+    },
+    {
+        "question": "How does a run out occur?",
+        "expected_answer": "A fielder throws the ball and hits the stumps before the batter reaches the crease."
+    },
+    {
+        "question": "What does DRS stand for?",
+        "expected_answer": "Decision Review System."
+    },
+    {
+        "question": "What is Hawk-Eye used for in cricket?",
+        "expected_answer": "It is a ball-tracking technology used to trace the trajectory of the ball, primarily for LBW decisions."
+    },
+    {
+        "question": "Which DRS component uses audio to determine if the ball hit the bat?",
+        "expected_answer": "UltraEdge."
+    },
+    {
+        "question": "What does Hot Spot use to show friction from the ball hitting the bat or pad?",
+        "expected_answer": "An infrared imaging system."
+    }
+]
